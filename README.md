@@ -1,4 +1,4 @@
-# Face Recognition Demo
+# Face Recognition Demo - JCH remake for RPi w/Debian Trixie
 
 A real-time face recognition application that uses the Raspberry Pi camera and Hailo AI accelerator to detect and recognize faces.
 
